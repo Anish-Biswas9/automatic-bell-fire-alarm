@@ -38,7 +38,7 @@ College team project. I built the circuit and wrote the firmware.
 
 ## How to run
 
-1. Open the Wokwi project: *add your link here*
+1. Open the Wokwi project: https://wokwi.com/projects/442551987058316289
 2. Start the simulation.
 3. Raise the temperature or turn the potentiometer to trigger the fire alert.
 
